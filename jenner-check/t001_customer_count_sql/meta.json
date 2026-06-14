@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_customer_count_sql",
+  "source_file": "Customer_Count.sql",
+  "source_blob_sha": "01e92a9f28c8a40ed1cb90fb6d0bb1a23fd6b780",
+  "source_commit": "3758c838e932074fa6d0fafe1f9a9e1b904c5080",
+  "tier": "real_data",
+  "notes": "Customer_Count.sql is the body of a SQL query (select count(gender) from customers). Wrapped verbatim in a PROC SQL block and supplied a small mock CUSTOMERS dataset (gender + companions) via autoexec so the COUNT(gender) aggregate runs in isolation. Query text unchanged; only the surrounding PROC SQL/QUIT and the sample table were added. Output: count(customers.gender) = 12."
+}

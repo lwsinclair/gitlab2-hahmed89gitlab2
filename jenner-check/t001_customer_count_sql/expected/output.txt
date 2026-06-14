@@ -1,0 +1,3 @@
+count(customers.gender)
+-----------------------
+                     12
